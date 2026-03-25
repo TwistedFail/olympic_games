@@ -1,0 +1,117 @@
+/* Import fontov z Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Pacifico&display=swap');
+
+body {
+    background-color: #f8f9fa; /* Jemne šedé pozadie, aby biela karta vynikla */
+    font-family: 'Inter', sans-serif;
+    color: #333;
+}
+
+/* Štýl pre nadpis v menu */
+.navbar-brand {
+    font-family: 'Pacifico', cursive;
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+}
+
+.navbar {
+    background-color: #0056b3 !important;
+    padding: 0.8rem 0;
+}
+
+.custom-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+    max-width: 500px; 
+    margin: 50px auto; 
+}
+
+.custom-card p {
+    font-size: 1.1rem;
+    color: #555;
+    margin: 20px;
+    align-self: center;
+}
+
+/* Úprava tlačidiel */
+.btn-primary {
+    background-color: #0056b3;
+    border: none;
+    padding: 12px 20px;
+    font-weight: 600;
+    border-radius: 8px;
+    width: 100%; /* Tlačidlo bude na celú šírku KARTY, nie obrazovky */
+    margin-top: 10px;
+}
+
+.btn-primary:hover {
+    background-color: #004494;
+}
+
+/* Úprava polí (inputov) */
+.form-control {
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.form-label {
+    font-weight: 600;
+    color: #495057;
+    margin-bottom: 8px;
+}
+/* Aby banner neprekrýval dôležitý obsah, ak je lišta fixná */
+body {
+    padding-bottom: 60px; 
+}
+
+#cookie-banner {
+    border-radius: 0;
+    z-index: 1050; /* Aby bol nad všetkým ostatným */
+    margin: auto;
+}
+
+/* --- responzivita --- */
+/* meta viewport should be added in <head> of each page:
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+*/
+
+/* univerzálne fluid utility*/
+.img-fluid,
+.table-responsive img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* stredné zariadenia a menšie */
+@media (max-width: 768px) {
+    .navbar-brand {
+        font-size: 1.25rem;
+    }
+    .custom-card {
+        padding: 20px;
+        margin: 20px auto;
+        max-width: 90%;
+    }
+    .btn-primary {
+        padding: 10px 16px;
+    }
+}
+
+/* malé zariadenia (telefóny) */
+@media (max-width: 576px) {
+    body {
+        padding-bottom: 80px; /* viac miesta pre fixný banner */
+    }
+    .custom-card {
+        padding: 15px;
+        margin: 10px auto;
+        max-width: 95%;
+    }
+    .form-control,
+    .btn-primary {
+        font-size: 0.9rem;
+    }
+}
